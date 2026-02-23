@@ -1,0 +1,1 @@
+The BaseCode Processing Pipeline will process your RNA BaseCode sample from unmapped reads (FASTQ file format) from a compatible sequencer (e.g. DNBSEQ-G99, DNBSEQ-G400) to BaseCode Synthetic Long Reads. The FASTQ files obtained from the sequencer are used as input to the BaseCode Processing Pipeline.
